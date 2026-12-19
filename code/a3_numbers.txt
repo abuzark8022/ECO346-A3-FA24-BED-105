@@ -1,0 +1,22 @@
+A3 numbers
+Economies remaining: 217
+2023 with value: 174, missing: 43
+ISO_A3 matched: 141/177
+ISO_A3_EH matched: 143/177
+ADM0_A3 matched: 142/177
+After Kosovo recode (ISO_A3_EH): 144/177
+Focus KNA 2023: 3.52308673594689; on map: 0
+Area table:
+Projection               Web Mercator (EPSG:3857)  Equal Earth (EPSG:8857)
+Continent                                                                 
+Africa                                       10.2                     22.2
+Asia                                         14.4                     23.1
+Europe                                       31.1                     17.1
+North America                                34.6                     18.1
+Oceania                                       3.3                      6.3
+Seven seas (open ocean)                       0.0                      0.0
+South America                                 6.4                     13.2
+Change both years: 167; map units with change: 141; falls: 57
+Largest rise: Nicaragua (NIC) 16.33888283818341
+Largest fall: Armenia (ARM) -13.315166408022371
+KNA change: 1.17433580863228
