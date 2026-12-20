@@ -1,22 +1,34 @@
-A3 numbers
-Economies remaining: 217
-2023 with value: 174, missing: 43
+ECO346 A3 Verified Numbers (FA24-BED-105)
+================================================
+Header lines skipped: 4
+Year columns: 66 (1960-2025)
+Raw WB long rows: 17556 (266 codes)
+Metadata matched rows: 17490/17556 (unmatched: 66, codes=['INX'])
+Aggregates inside metadata (empty Region): 48 codes (3168 rows)
+Economies remaining (non-empty Region): 217 (14322 rows)
+2023 economies with value: 174, missing: 43
 ISO_A3 matched: 141/177
 ISO_A3_EH matched: 143/177
 ADM0_A3 matched: 142/177
-After Kosovo recode (ISO_A3_EH): 144/177
-Focus KNA 2023: 3.52308673594689; on map: 0
-Area table:
-Projection               Web Mercator (EPSG:3857)  Equal Earth (EPSG:8857)
-Continent                                                                 
-Africa                                       10.2                     22.2
-Asia                                         14.4                     23.1
-Europe                                       31.1                     17.1
-North America                                34.6                     18.1
-Oceania                                       3.3                      6.3
-Seven seas (open ocean)                       0.0                      0.0
-South America                                 6.4                     13.2
-Change both years: 167; map units with change: 141; falls: 57
-Largest rise: Nicaragua (NIC) 16.33888283818341
-Largest fall: Armenia (ARM) -13.315166408022371
-KNA change: 1.17433580863228
+Before recode: AJ1=34, AJ2=31
+After Kosovo recode (ISO_A3_EH='XKX'): 144/177 (AJ1=33, AJ2=30)
+Focus k=105: St. Kitts and Nevis (KNA) 2023=3.523087%; on map=0
+
+Continent area shares (%, excl. Antarctica):
+Projection               Web Mercator (EPSG:3857)  Equal Earth (EPSG:8857)  Diff (pp)
+Continent                                                                            
+Africa                                       10.2                     22.2      -12.0
+Asia                                         14.4                     23.1       -8.7
+Europe                                       31.1                     17.1       14.0
+North America                                34.6                     18.1       16.5
+Oceania                                       3.3                      6.3       -3.0
+Seven seas (open ocean)                       0.0                      0.0        0.0
+South America                                 6.4                     13.2       -6.8
+
+Change 2013->2023 (all economies): 167, falls: 72
+Change 2013->2023 (map units): 141, rises: 84, falls: 57
+Largest rise: Nicaragua (NIC) +16.338883 pp (2013=9.8452, 2023=26.1841)
+Largest fall: Armenia (ARM) -13.315166 pp (2013=19.7114, 2023=6.3962)
+Focus KNA change: +1.174336 pp (2013=2.3488, 2023=3.5231)
+
+Bonus Dorling circles plotted: 170 (with remit data: 144, no remit data: 26)
